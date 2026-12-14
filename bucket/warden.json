@@ -1,12 +1,12 @@
 {
-    "version":  "0.11.0",
+    "version":  "0.12.0",
     "description":  "Warden: identity-native infrastructure access. The tray app and the warden command-line client.",
     "homepage":  "https://github.com/magicorntech/homebrew-warden",
     "license":  "Proprietary",
     "architecture":  {
                          "64bit":  {
-                                       "hash":  "18505015f59447ace1d3e4feb13a15e1435977d1dcda4c3f3139f9a41da483a9",
-                                       "url":  "https://github.com/magicorntech/homebrew-warden/releases/download/v0.11.0/Warden-0.11.0-x64-portable.zip"
+                                       "hash":  "60133dd4bb59a44f04fedb1f88aeaaec2b19d3980a6159621e215bbaac79569d",
+                                       "url":  "https://github.com/magicorntech/homebrew-warden/releases/download/v0.12.0/Warden-0.12.0-x64-portable.zip"
                                    }
                      },
     "bin":  "warden.exe",
