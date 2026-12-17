@@ -1,0 +1,16 @@
+PackageIdentifier: Magicorn.Warden
+PackageVersion: 0.12.4
+InstallerLocale: en-US
+InstallerType: wix
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/magicorntech/homebrew-warden/releases/download/v0.12.4/Warden-0.12.4-x64.msi
+  InstallerSha256: 29D3BEA5E5B447A2A2E227889F3027CB7549AF59415B62C607D4E18759A5BFCF
+  ProductCode: '{8598904E-2D2D-4BCB-ACE5-574EAD4D60F7}'
+ManifestType: installer
+ManifestVersion: 1.6.0
