@@ -1,9 +1,9 @@
 cask "warden" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.12.3"
-  sha256 arm:   "641ada713186a89a15da72cd69c4988951c1a801f797400c3ebff8ee54011e49",
-         intel: "e08039f73e82f45dccae8b2a6879f09caaa0904cdf13178d1e79a1962061d463"
+  version "0.12.4"
+  sha256 arm:   "7731befaea193346a0e5fb54720068c3da3bb4fc01c96940be71acd9a27a8fd5",
+         intel: "277f95e961d6592eb4970f9752c06f1404d75ea747b93c983637434df7bee99a"
 
   url "https://github.com/magicorntech/homebrew-warden/releases/download/v#{version}/Warden-#{version}-#{arch}.zip"
   name "Warden"
